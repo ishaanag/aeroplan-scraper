@@ -1,0 +1,24 @@
+[project]
+name = "aeroplan-scraper"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "patchright>=1.44",
+    "playwright-stealth>=1.0.6",
+    "typer[all]>=0.12",
+    "rich>=13.0",
+    "pydantic>=2.0",
+    "python-dateutil>=2.9",
+    "streamlit>=1.30",
+    "streamlit-tree-select>=0.0.5",
+]
+
+[project.scripts]
+aeroplan = "aeroplan.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["aeroplan"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
